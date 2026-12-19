@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Sinistar
+Comment=Sinistar (1983 Williams Electronics Arcade) recreated in Rust
+Exec=sinistar
+Icon=sinistar
+Categories=Game;ArcadeGame;
+Terminal=false
